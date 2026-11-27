@@ -1,0 +1,59 @@
+Lecture 1. Introduction to business research and qualitative methods.
+
+Hello, colleagues! I am delighted to welcome you to the start of our course. My name is Saule Kupeshova. I hold a PhD in Economics and I am an Associate Professor. Today we open the door to the world of business research.
+
+Let us agree right away: forget about dusty libraries and purely academic dissertations. That is not why we are here. In 2026, business research is not an elective. It is a guidance system for a leader.
+
+Tell me, can a captain steer a ship through fog relying only on intuition? Probably, yes. Until the first iceberg. Business works exactly the same way. Intuition is a wonderful thing, but in an age of turbulence it is not enough. To make truly strong decisions we need data. And today we will talk about the most subtle and interesting part of that data: qualitative methods.
+
+By the end of today's session, a new picture should take shape in your mind. You will start to see problems in your company not as fires to be put out, but as research questions.
+
+Why do we start with qualitative research? Because business is not only spreadsheets, charts and KPIs. Business is, first of all, people. And people, as we know, are far from always logical. Numbers can show what is happening: sales have fallen by fifteen percent, staff turnover has risen. But numbers will never answer the question: why?
+
+Qualitative methods, such as interviews, observation and the analysis of experience, let us look under the hood of an organisation. We can see the hidden fears of employees, the real motives of customers, and the invisible threads that actually drive your business processes.
+
+Let us be clear. What is business research, in essence? It is an organised way to understand a problem before you start spending budgets on solving it.
+
+In theory everything looks simple: frame the problem, choose a method, collect data, analyse it, make a decision. Beautiful, isn't it? But in real life a researcher is like a detective. You put forward a theory, start digging, realise you have gone the wrong way, come back and refine the question.
+
+And this is where it is important not to mix up the tools. Quantitative methods are our thermometer. They measure the temperature. Qualitative methods are the MRI. They show the cause of the inflammation. If a team's productivity has dropped, a quantitative report will show the fact. But only qualitative research will reveal that people are simply afraid of the new boss, or do not believe in the company's strategy. Do you see the difference? Depth versus breadth.
+
+Let us look at the scalpels we have in our toolkit. These are not just terms; they are different angles of view.
+
+The case method, or case study. We take one situation, one company, and dissect it to the bone. Why did a competitor's project take off while ours did not? A case gives us a three-dimensional picture.
+
+Observation. My favourite method. You know, in interviews people often bend the truth. Not out of malice, they simply want to look better. But it is hard to hide the truth in everyday work processes. Observing meetings or work in the field shows the real culture of a company, not the one written in the brand book.
+
+Phenomenology. It sounds complicated, but the idea is simple: it is the study of subjective experience. What does an employee feel when a new incentive system is introduced? Are they inspired, or furious?
+
+Hermeneutics. Working with texts. Corporate correspondence, orders, chats: this is the DNA of a company. The way you phrase tasks creates the reality your people live in.
+
+Action research. This is when the researcher steps into the process, changes it, and watches how the system reacts. The most energising method for a hands-on manager.
+
+Now imagine a simple chain: problem, questions, methods, data, analysis, decision. It is simple, but it holds enormous power. A strong leader is not someone who instantly gives an answer. It is someone who can build the path to that answer. The decision always comes at the end of this chain, not at the beginning. Understanding first, action second.
+
+Let us look at an example. Imagine a large company introducing an expensive CRM system. The logic is iron-clad: make everything transparent and efficiency will rise. Six months pass. The system is running, reports are coming in, but sales have not moved.
+
+The quantitative data say: activity in the system is low, forty percent of the features are not used. Management is furious: the training was poor, let's run two more workshops!
+
+But then we switch on the qualitative approach. We run a series of anonymous interviews. And what do we find? Employees see the CRM not as a helper but as a digital collar. They spend time working around the system to hide real failures. The problem was not the software, it was trust. You see? Without qualitative analysis, the company would have kept treating a fracture with the band-aid of more training.
+
+Now imagine that you are that leader. A new employee appraisal system has made everyone angry, and performance has dropped. What will you do?
+
+Option A: a survey of a thousand people, asking "How angry are you on a scale from one to ten?"
+
+Option B: simply cancel everything and go back to how it was.
+
+Option C: hold ten in-depth interviews with the informal leaders of each department.
+
+Option C, of course! Only this way will you learn that perhaps the problem is not the appraisal itself, but the way middle managers presented it. Qualitative methods crack the human code of your organisation.
+
+Colleagues, today we have laid the foundation. We have understood that an organisation is a living organism, not a mechanism of cogs. And to manage that organism, you need to be able to listen to it.
+
+Qualitative research is your move from "I think" to "I know, and I can prove it". That is what mature managerial thinking looks like.
+
+Your homework: think of any problem at work over the past year. Which method, interviews, observation or a case study, would have helped you see its true cause? Describe it in two paragraphs.
+
+In the next lecture we will move to practice: we will design your own research study. From idea to blueprint.
+
+Thank you for being so engaged! Explore the world around you. It is far more interesting than it seems at first glance. See you next time!
