@@ -1,0 +1,113 @@
+Lecture 7. Sampling: the art of precise selection.
+
+Introduction. The point of no return.
+
+Hello, colleagues! This is Saule Kupeshova. Today we have reached the moment I call the point of no return in the design of any business research. Our topic is sampling.
+
+Do you know the main mistake of a novice researcher, or an ambitious top manager? It is the dangerous and very expensive illusion that more means better. Many people think that if we ask a thousand people instead of a hundred, the result automatically becomes ten times more accurate. But in business this rule often works exactly the other way round. If you try to boil the whole ocean to drink one cup of tea, you will not get the best tea in the world. You will simply burn through all the company's resources and your employees' time.
+
+Imagine you are a head chef cooking a huge cauldron of plov for a thousand guests. To find out whether it is ready, and whether it has enough salt, you do not need to eat the whole cauldron. One correctly taken spoonful is enough. But the key word here is correctly. If you scoop only from the top, where the rice is, you will not know the taste of the meat. If you scoop only from the very edge, you will not know whether the middle is cooked. The sample is that very spoon, which must represent the taste of the whole dish. Today we will learn to take that scoop so that your conclusions are strategically right, and your analytics budgets stay intact.
+
+Goals and philosophy. The logic of representativeness.
+
+After this lecture you will stop confusing quantity with quality for good. We will look at two fundamentally different worlds, two approaches to reality.
+
+The first is the world of probability sampling. Here mathematical statistics, probability theory and the law of large numbers rule. It is a world of charts, trends and hard evidence for shareholders.
+
+The second is the world of non-probability sampling. Here expert selection, depth of insight and the search for unique experience rule. It is a world of meanings, innovation, and answers to the question: why is everything going wrong?
+
+You will learn to determine the size of that spoon for your specific project. We will understand when we need a cold, random selection, and when we need a targeted search for particular holders of hidden knowledge. And most importantly, we will look at the concept of representativeness. It is the magical property that lets us confidently tell the board of directors: "By asking just fifty key clients, we understand why the other five thousand might leave us." Representativeness is when your small group is a mirror image of the entire huge audience.
+
+Population versus sample. A mirror of reality.
+
+Let's go back to our logical chain. We have already identified the problem, built a conceptual model and prepared questions. Now the main question is: whom exactly should we ask?
+
+Research has a basic concept: the population. It is absolutely all the people or objects we want to draw conclusions about. For example: all users of our mobile app in the C I S countries, or all full-time employees of the corporation with an annual income above one million.
+
+Since we cannot question everyone, and have no right to spend millions doing so, we create a sample: a micro-model of that huge group. A mistake at this stage is fatal. It is like the foundation of a house: if it is crooked, the walls, your data, will inevitably crack.
+
+Here is an example of a distorting mirror. If you are researching why brand loyalty is falling, but you only ask people who gave you five stars in the app store or wrote an enthusiastic review on social media, you will get an inspiring, beautiful, but completely useless lie. You simply will not see the ones who are missing: those who ran into a problem and quietly left for your competitors. A good sample is a clean, flat mirror. If it is distorted by your wish to hear pleasant things, you will see in it not your real business, but your own management hallucinations.
+
+Probability methods. The mathematics of trust.
+
+The first class of methods we will look at is probability sampling. The main principle here: every element of your database, every client or employee, has an equal, non-zero chance of being included in the project. This is the foundation for quantitative reports.
+
+Simple random sampling. This is a pure lottery. You have a C R M database of ten thousand names, and a random number generator picks three hundred of them. It is fair, and it rules out your personal liking for convenient clients. But remember: the method works only with a perfectly clean, up-to-date database.
+
+Systematic sampling. The step method. You take every nth person from the list. For example, every twentieth customer who enters the shop during the day. It is simple and highly effective, as long as your list has no hidden rhythm. For example, if every twentieth customer is always a wholesale buyer, the data will be distorted.
+
+Stratified sampling. This is already advanced data management. We divide the base into important groups, called strata. For example: V I P clients, mid-range, and economy. And from each group we take people in proportion to their contribution to your revenue. This ensures that the voice of the minority that brings you eighty percent of your profit is not lost among the mass of small transactions.
+
+Cluster sampling. Indispensable when you have a huge geography, for example a hundred branches across the country. We do not look for one person in each city; that is a logistical nightmare. We choose five typical branches as clusters, and study them in full. This saves millions on research logistics while keeping the conclusions accurate.
+
+Non-probability methods. The power of the expert eye.
+
+In qualitative research we do not need a random crowd. We need the right people: those who have unique experience. This is where non-probability methods come into play.
+
+Convenience sampling. This means asking whoever happens to be at hand. It is cheap and fast, but deadly dangerous for strategy. If you question colleagues in the smoking area or the canteen, you will only learn the opinion of those who smoke, or who have lunch at eleven in the morning. Representativeness here tends towards zero. It is a method for a quick first look, but not for making decisions.
+
+Snowball sampling. Ideal for closed markets or complex B to B. You find one rare expert, for example the chief engineer of a unique plant, interview them, and at the end ask: "Could you recommend a colleague who understands this problem as deeply as you do?" One contact leads to another. This is how we reach the top of the pyramid, which is usually hidden from outsiders and from databases.
+
+Purposive, or expert, selection. Here you yourself, like a surgeon, choose the respondents. If you are studying why a new I T system is being sabotaged, you do not need all employees. You need two groups: the opinion leaders, who others follow, and the fierce opponents, who protest the loudest. Truth is born at these poles. The middle usually just adapts to the leaders.
+
+Quota sampling. This is manual tuning of representativeness. You decide in advance: "I need to ask exactly fifteen millennial men and fifteen Generation Z women." As soon as the quota is filled, you stop. It imitates the structure of the market without complex random number generators.
+
+Sampling error. Where are the traps hidden?
+
+Why do samples break, even at great companies? There are two types of error you must know by sight.
+
+The first is statistical error. It is as inevitable as gravity. It is simply the margin of error that comes from not asking everyone. It is cured by simply increasing the size of the group. The larger the sample, the smaller this error.
+
+The second is systematic error, or bias. It is a hundred times more dangerous. This is when you chose the wrong people from the start. It is a design error, not a maths error.
+
+Remember the classic failure of nineteen thirty-six in the United States. The Literary Digest magazine polled an incredible two million people by telephone and predicted a crushing victory for Landon over Roosevelt. But Roosevelt won by a huge margin. Why? Because in nineteen thirty-six only wealthy people had telephones and cars. The magazine polled two million well-off people and completely ignored the millions of workers who had no telephone, but did have a vote. A huge sample, and an absolute failure.
+
+In business this happens every day: you survey only those who visited your website, and make decisions for the whole market, completely ignoring those who never reached your website at all.
+
+Sample size. How many is enough?
+
+One of the most frequent questions I am asked on E M B A programmes is: "Professor, tell me honestly, how many people do I need to ask for people to believe me?"
+
+In qualitative research, interviews, the rule of theoretical saturation applies. This is the moment when each new interview stops bringing you new knowledge. You are listening to the twelfth respondent and you realise: "I have already heard this from the third, the fifth and the eighth." That's it; the puzzle is complete. So, stop. In business, for deep insights, this is usually twelve to fifteen interviews. More is often a waste of time.
+
+In quantitative research everything is stricter. The size depends on what margin of error you are prepared to accept. Business usually accepts a five percent margin of error at a ninety-five percent confidence level. For a market of a million people, that means a sample of about three hundred and eighty-four respondents.
+
+But remember Saule Kupeshova's golden rule: better fifty right respondents, selected scientifically, than five thousand random passers-by caught at the metro. The quality of your sample's structure is always more important than the volume of data in an Excel spreadsheet.
+
+An example from practice. The Fujifilm case.
+
+When Fujifilm, in the early two thousands, was deciding how to save its business in the era of total digital, it did not run mass street surveys on the topic "Do you love film?". The answer was obvious. It used precise, purposive expert selection.
+
+The company went to dermatologists, biochemists and cosmetologists. Why? Because it analysed its patents and realised that its main scientific competence was preventing the oxidation of collagen, so that photographic film would not turn yellow over time. And human skin ages according to the very same chemical laws! They did not need the opinion of millions of photography fans. They needed the insights of twenty scientists. The result? The legendary Astalift skincare line, which today brings the corporation billions and literally saved it from the bankruptcy that befell Kodak. The right sample is not a question of statistics; it is a question of a brand's survival.
+
+A mini case for self-check. The online course problem.
+
+Let's test your knowledge. The situation: your company has introduced an online learning system, but employees are dropping out of courses halfway through in large numbers. You need to understand why.
+
+Option A: send a questionnaire to all ten thousand employees of the company. What will happen? You will get answers mainly from the most disciplined top students, who complete everything anyway. Those who dropped the course will most likely ignore your questionnaire too. The data will be useless.
+
+Option B: use the database to find twenty people who started the course, reached exactly lesson three, and there pressed the exit button for good.
+
+It is option B that will give you the answer. You do not need the ones who are doing well. You need the ones who stumbled. Your task is to dissect the barrier. That is the art of sampling.
+
+Conclusion and homework.
+
+So, colleagues, today we learned to be snipers, not machine-gunners, in the world of data. We saw how a huge, chaotic mass of people turns into a precise, manageable micro-model.
+
+Remember three main conclusions:
+
+The sample is the D N A of your research. If there is an error in the D N A, the whole body of your project will be defective.
+
+Randomness is ideal for testing hypotheses, but targeted, purposive selection is the only path to new meanings and innovation.
+
+An error in choosing respondents cannot be fixed by any mathematics. No neural network will save a report if you asked the wrong people.
+
+Your homework. First: clearly define the population for your current or future business project.
+
+Second: describe which sampling method you will choose and, most importantly, argue why.
+
+Third: identify your critical respondent: the person without whose opinion your whole study would lose its meaning.
+
+In the next lecture we will move on to the most exciting stage: quantitative methods. We will learn to turn these samples into charts, trends and iron-clad evidence that no finance director will be able to dispute.
+
+Thank you for your attention! Choose the right people, and remember: one spoonful of plov will tell you more about the cauldron than a ton of numbers, if that spoonful is taken wisely. See you next time!
