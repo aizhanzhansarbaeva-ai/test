@@ -1,0 +1,93 @@
+Lecture 3. Literature review and scholarly sources.
+
+Hello! I am glad to see you. My name is Saule Kupeshova. I hold a PhD in Economics and I am an Associate Professor. Today's topic is one that many students, and even experienced managers, consider a necessary evil. We are talking about the literature review and working with scholarly sources.
+
+It is usually seen as a boring chore. You need to collect fifty references, put the commas in the right places in the bibliography, and forget it like a bad dream so you can move on to the real work. But I am here to prove the opposite. The literature review is the real work. It is your reconnaissance.
+
+Imagine you are entering a new market. You would not act blindly, would you? You would study competitors and the history of successes and failures. In business research, the literature is the collective experience of thousands of smart people who have already stepped on these rakes before you. Our task today is to learn to use that experience, so that we don't reinvent the wheel, but build at least an electric car on top of it.
+
+After this lecture you will leave with four concrete skills that separate a professional strategist from someone who just googles.
+
+First, you will learn to filter out information noise and find the sources that really move your management problem forward.
+
+Second, we will master critical analysis. You will stop simply retelling articles and start setting them against each other, striking sparks of truth.
+
+Third, we will learn to find blank spots: those zones of uncertainty where your competitors are guessing, while you will be doing precise research.
+
+And finally, we will create a theoretical lens: the frame through which you look at your data and see in it not just numbers, but a guide to action.
+
+So where does a search begin? Certainly not with a random click on the first link. We need a strategy.
+
+In business we mix: we take academic articles to understand models and fundamental laws, and we add reports from consulting giants such as McKinsey or Gartner to feel the live pulse of the market.
+
+But how do you know whether a source can be trusted? In 2026 there is far too much information, and ninety percent of it is noise. Use my five filters.
+
+Who is the author? A recognised expert, or a self-styled guru of science?
+
+Methodology. How did they find this out? Did they ask three friends, or run a meta-analysis of ten thousand companies?
+
+Context. A study of the motivation of software engineers in Silicon Valley may not work at all for factory workers in Norilsk. Remember that.
+
+Time. In our field, ideas age faster than smartphones. Look for recent work.
+
+Limitations. If an author writes that the model is perfect and always works, close the article. A real scientist always knows the limits of applicability.
+
+And use the snowball method. Found one great article? Look at whom it cites: that is the foundation. Then look at who cites it now: that is the frontier of research.
+
+The main trap is turning the review into a school essay: Smith said this, and Jones said that. It is boring and useless.
+
+Critical analysis is when you ask: why do Smith and Jones say different things?
+
+For example, take two studies of leadership. One says: tight control is needed. The other says: give people freedom. Who is right? Both! Only the first studied crisis management in fire brigades, and the second studied creative teams of designers.
+
+Your job in the review is to find these points of divergence. Compare theories, methods and, above all, applicability.
+
+A practitioner's tip: keep a literature matrix. The columns are author, method, context, and a column called "What does it give me?". Once you have such a table for ten to fifteen sources, the review practically writes itself, because you will be holding a map of arguments rather than a pile of scattered notes.
+
+Now about blank spots, or research gaps. This is the most valuable part for a leader.
+
+A gap is not when nobody has written about success. A gap is when nobody has written about success for small logistics businesses under the 2024 sanctions.
+
+Finding a gap means finding a risk that has not yet been calculated. If you frame the gap as "We do not know how current changes affect the loyalty of Generation Z in our region", your study automatically becomes extremely valuable. You reduce uncertainty, which means you save the company money.
+
+Theory is not boring. It is your glasses. Without them everything is blurred.
+
+If you are studying staff turnover, you can put on the glasses of Herzberg's theory of motivation. Then you will see that people leave not because of pay, which is a hygiene factor, but because of a lack of growth, which is a motivator.
+
+Your theoretical basis is not a list of books. It is an explanatory model. It links the problem, the questions and the methods into one logical chain. If your goal is to understand meanings, theory will suggest interviews. If you need to confirm scale, it will suggest statistics. Without theory you just collect facts in a bag. With theory you build a house.
+
+Let us look at a case. You are studying remote work.
+
+Article A says: productivity rose by twenty percent!
+
+Article B says: people burn out, and communication breaks down.
+
+Instead of choosing the one you like better, dig deeper. It turns out that Article A measured the short-term result, the first three months, while Article B measured the long-term result, after a year.
+
+Your conclusion as a researcher: remote work gives a boost at the start, but in the long run it requires new methods to sustain engagement. Do you feel it? That is already a management decision, not just a retelling of other people's thoughts.
+
+Now imagine: you find an article that completely refutes your idea. What will you do?
+
+Pretend you never saw it? A bad path: reality will catch up with you anyway.
+
+Drop your idea? Also too early.
+
+Take its methods apart? Correct!
+
+Perhaps the sample was three people? Or perhaps they measured loyalty by the number of likes on social media? Always look at how exactly the data were obtained.
+
+And check yourself right now.
+
+Can you explain, based on what you have read, how leadership in IT differs from leadership in medicine?
+
+Do you see what is missing in the existing articles for your company?
+
+Do you have a theoretical frame that explains the link between your actions and the result?
+
+Let us draw the line. The literature review is the foundation. If it is shaky, the whole building of your research will collapse at management's first serious question. But if you have done good reconnaissance, your argument will be bulletproof.
+
+Your homework: find one good scholarly article on your topic, using Google Scholar or platforms such as CyberLeninka or eLibrary. Do a quick analysis of it: what is its aim, what is its method, and, most importantly, what two limitations do you see? Write about it in three sentences.
+
+In the next lecture we will start turning this knowledge into a conceptual model. We will draw the map of your research: what affects what, and how to prove it.
+
+Thank you for your attention! Read between the lines, look for contradictions, and never take other people's conclusions on faith without checking the methodology. See you next time!
