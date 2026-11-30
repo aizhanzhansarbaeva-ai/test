@@ -1,0 +1,87 @@
+Lecture 5. Interviews as a method of qualitative data collection.
+
+Hello, colleagues! I am Saule Kupeshova, and today we move on to the most alive stage of our course. We are going to talk about interviews.
+
+Do you know what the main magic of this method is? The numbers in reports are the skeleton of a business. The processes in procedures are its muscles. But an interview lets us hear the heartbeat of the organisation. It is the moment when we stop looking at people as rows in a database and start seeing them as carriers of unique experience, fears, ambitions and hidden motives.
+
+Why is the interview the royal method of qualitative analysis? Because a survey is a fence with holes: you only see what the slot of the question allows. An interview is an open door. Here you can follow the other person's thought, catch an accidental slip of the tongue, and bring to light an insight that will save your project from failure. Today we will learn not just to talk, but to carry out a deep research scan.
+
+Goals and expected results. What will we learn?
+
+After this lecture you will switch from the mode of just an interviewer to the mode of an analyst-psychologist.
+
+We will look at three types of interview and understand when you need to keep the other person within a strict frame, and when to give them complete freedom. We will learn to phrase questions so that the respondent does not give you boring, rehearsed phrases, but tells real stories.
+
+But most importantly, we will touch on reflexivity. You will understand how your own persona, your voice and even your job title affect what people tell you. And, of course, we will learn to separate socially desirable lies from bare facts. By the end of the session you will have a ready-made script for your first professional interview.
+
+The role of interviews in practice. Why does a manager need this?
+
+Let's be honest: a manager interviews people all the time anyway: when hiring, in team meetings, when someone leaves. But a research interview is something different. Here your task is not to assess the person, but to understand the context.
+
+An interview is the only way to find out why your perfect strategy crashes into reality. The numbers will show that the K P Is are not being met. But only a series of interviews with front-line employees will reveal that they are sabotaging the new system, because it feels to them like a surveillance tool rather than help. An interview turns inexplicable behaviour into a logical sequence of meanings.
+
+Types of interview. Choosing the calibre.
+
+We have three main types of weapon in our arsenal.
+
+The structured interview. This is your metronome. You have a list of questions, and you do not step away from it at all. Everyone is asked the same way. Why? So that afterwards you can easily compare the answers of a hundred people. It is almost a questionnaire, but with a living voice.
+
+The semi-structured interview. The gold standard of business research. You have a guide, a map of the key topics, but if the respondent suddenly touches on something incredibly interesting that is not in the plan, you turn that way. It is a balance between discipline and curiosity.
+
+The unstructured interview. This is pure jazz. You have only one broad theme. You simply ask: tell me about your experience of working here. This method is ideal at the beginning of a project, when you yourself do not yet know which questions will become the main ones.
+
+The choice depends on your goal. If you are testing a hypothesis, take the structure. If you are looking for new ideas, choose a free format.
+
+The art of the question. How do you get people talking?
+
+Remember: a bad question kills good research.
+
+The main rule: open questions only.
+
+The question "Do you like working at our company?" is a dead end. The respondent will say yes, because they want to keep their job, or no, because today is Monday.
+
+Ask instead: "Describe your most productive day in the last month. What exactly made it that way?" Do you see the difference? Here the person has to recall details, feelings and facts.
+
+The second rule: neutrality.
+
+Don't ask: "How much does the slow internet in the office annoy you?" You have already imposed the emotion of annoyance on the person. Ask: "How does the office's technical equipment affect your work?"
+
+And the third: down with jargon. If you ask an ordinary manager about deprivation under conditions of organisational ambidexterity, they will simply decide you are a snob. Speak the language of people, not textbooks.
+
+Reflexivity. Who are you in the eyes of the respondent?
+
+Now for something important and uncomfortable. Reflexivity.
+
+A researcher is not clear glass. If you are the H R director interviewing a junior employee, remember: there is an invisible wall of hierarchy between you. They will smile at you and say that everything is fine.
+
+You must be aware of your shadow. If you know that your position may put pressure on people, hire an external interviewer, or begin the conversation with guarantees of anonymity and a show of vulnerability. Reflexivity is the ability to understand why you are being told exactly this, and exactly now.
+
+Honesty checks. A lie detector for the analyst.
+
+How do you know you are not being lied to?
+
+First, use follow-up questions. If a person says, "We have a great team", ask them for an example of a situation where this greatness showed itself. If there are no examples, it is just a polite phrase.
+
+Second, triangulation. Compare what the person said with what is written in the documents, or with what their colleague said.
+
+Third, watch the non-verbal cues. If a person is talking about delight, but has their arms crossed and is looking at the floor, their body is shouting the truth at you. Write these observations down in the interview protocol.
+
+An example from practice. The mobile app case.
+
+Remember our example with the app. The survey showed: the interface scores five out of five. But people do not open it.
+
+During an interview, one of the women users let slip: "Yes, the buttons are pretty, but I have to click three times just to see my balance, and I have no time, I'm on the run."
+
+Bingo! The problem is not the design, but the user scenario. No questionnaire with yes or no answers would have revealed this nuance. Only a live interview made it possible to find this golden click.
+
+Conclusion and finale.
+
+So, today we learned to listen and to hear. We covered the types of interview, questioning technique, and the importance of self-reflection.
+
+An interview is not an interrogation. It is a shared journey towards the truth. And the more you trust the respondent, the more they will trust you with their most valuable insights.
+
+Your homework: choose the topic of your research. Write five open questions. An important condition: they must not contain a single scientific term. Test them on a friend or colleague. If they answered yes or no, the question needs to be rewritten.
+
+In the next lecture we will move on to methods where we do not need to ask anything at all. We will observe. We will learn how to see the invisible, and how to read an organisation through its documents and through people's behaviour.
+
+Thank you for your attention! Go and listen: the world of business is full of amazing stories, if you know how to ask about them. See you next time!
