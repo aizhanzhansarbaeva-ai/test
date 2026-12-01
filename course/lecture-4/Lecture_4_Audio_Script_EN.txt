@@ -1,0 +1,131 @@
+Lecture 4. Theory, models and hypotheses: the architecture of business thinking.
+
+Introduction. The infrastructure of meaning.
+
+Hello, colleagues! I am glad to see you again on our course. This is Saule Kupeshova. Today we have perhaps the most intellectual and, honestly, the most underrated topic in management. We are going to talk about theory, conceptual models and hypotheses.
+
+I know what you are thinking right now. Academic boredom again? Saule, we are here for real business, for practice! Let me turn that idea upside down straight away. In today's dynamic world, theory is not dusty volumes in a library. It is your infrastructure of meaning. Imagine that data are bricks. You may have millions of them. But without a blueprint, which is theory, and a construction plan, which is the model, those bricks remain just a heap of rubble under your feet that you keep tripping over.
+
+Data can tell us what happened: for example, sales fell by twenty percent, and staff turnover in the IT department doubled. But numbers on their own will never answer the question why. Why did the customer go to a competitor, even though we are cheaper? Why did a talented developer burn out? Only theory explains cause and effect and, critically for a leader, shows exactly which lever to pull to fix things. Without theory, a manager is like a medieval alchemist who mixes everything together in the hope of getting gold. Today we will learn to build logical blueprints that turn your intuitive guesses into precise engineering calculations.
+
+Goals and expected results. Three pillars.
+
+By the end of this lecture you will master three powerful tools that separate a professional analyst from someone who just likes to talk about success.
+
+First, we will look at the role of theory as a navigation map. You will understand how to use the experience accumulated by humanity so that you do not reinvent the wheel. Theory will show you exactly where to look for answers, and which directions are not worth a single minute of your time. That saves the company enormous resources.
+
+Second, we will move on to designing conceptual models. We will learn to visualise the logic of any process. It is literally the skeleton of your research: if the spine is crooked, all the flesh of your analytics, all your reports and CRM exports, will grow the wrong way, and the project will collapse under its own weight at the first reality check.
+
+Third, we will sharpen the art of formulating hypotheses. A hypothesis is not just the phrase "I think so". It is a testable prediction with a strict form. Do you know the fundamental difference between a fortune teller and a scientist-manager? The scientist states a hypothesis and sincerely looks for a way to refute it, in order to get to the truth. The fortune teller always looks only for confirmation, ignoring inconvenient facts. We will learn to be researchers who are not afraid of the truth, even when we do not like it.
+
+Why does this matter to you personally? So that you stop being a firefighter and become an architect of systems. When you have a model, you see a problem three months before it shows up in the financial report. That is real self-management and project management at the highest level.
+
+What is theory in business? Lenses of perception.
+
+Let us dig deeper. What is theory, really? In management, theory sets the frame in which you interpret chaos. Theory is not an answer. It is the right question you ask reality.
+
+Here is an example. Imagine your department is in trouble: people are leaving one after another. If you look at the world through classical economic theory, your brain produces a solution: people are rational agents, they seek gain, so we just need to raise salaries by fifteen percent and they will stay. You fight for the budget, raise pay, and three months later turnover continues. Why? Because the economic lens was too narrow.
+
+But if you take the theory of organisational justice, it suggests something else. It explains that people evaluate their work by comparison. People leave not because they are paid little in absolute terms, but because they are paid less than the colleague at the next desk who works at half strength. Or because the way bonuses are distributed is not transparent. Do you see the magic? The theory immediately highlighted a hidden variable: the perception of fairness. Without this theory you would simply have burned the company's budget.
+
+In business research, theory is a lens.
+
+If you put on the lens of customer experience, you will see emotions and pain points in the data.
+
+If you put on the lens of transaction costs, you will see not bad employees, but unnecessary contracts and bureaucratic delays.
+
+A strong leader owns a set of such lenses. They understand: if a hammer does not help drive in the nail, perhaps it is a screw, and you need to change the tool. The ability to change theory in time is a sign of a flexible mind. We do not bend facts to fit a theory; we choose the theory that best explains the facts. In business, the survival of the company depends on that choice.
+
+Building a conceptual model. Drawing the architecture.
+
+Now let us move on to engineering design. A conceptual model is a visualisation of your logic. It is a diagram where arrows show what affects what, and under which conditions. If you cannot draw your idea on a sheet of paper as three or four boxes, it means you do not fully understand the process yourself.
+
+Every good model contains three types of elements. Let us go through them so that you can build your own model today.
+
+The first element: independent variables.
+
+These are our input factors, the things we can influence directly. For example: the intensity of staff training, the size of the advertising budget, or the introduction of a new CRM system. These are causes.
+
+The second element: dependent variables.
+
+This is our target, what we want to change. For example: revenue, the level of staff engagement, or the average time it takes to process a request. These are effects.
+
+The third element: moderators and mediators.
+
+Many managers forget about them, and this is exactly where failures come from.
+
+A mediator is an intermediate link. You think: a discount, the cause, will increase sales, the result. But in reality the discount must first create a feeling of value in the customer, that is the mediator, and only that feeling leads to a purchase. If the customer did not notice the discount banner, the chain breaks.
+
+A moderator is a condition that changes the rules of the game. For example, advertising on TikTok works very well with young people, a strong link, but has almost no effect among professionals over fifty. Age here is the moderator. It determines whether your cause will work.
+
+When you draw such a model, a moment of truth happens. You realise: wait, why did I decide that introducing artificial intelligence would raise profit straight away? Perhaps AI must first reduce the time spent on routine operations, that is the mediator, which lets managers spend more time with customers, and only then does profit grow? This level of detail saves you from losses of millions. You build a hypothesis about the mechanism of success, instead of simply hoping for luck.
+
+Formulating hypotheses. The art of prediction.
+
+Once the model is ready, we move on to formulating hypotheses. A hypothesis is a concrete, testable prediction. It is the bridge between abstract theory and the harsh reality of numbers.
+
+How do you know your hypothesis works?
+
+A bad hypothesis sounds like a slogan: "We need to communicate better as a team." That is not a hypothesis. It is a toast. It cannot be measured or refuted.
+
+A good hypothesis has three features: clarity, measurability and falsifiability.
+
+Example: increasing the frequency of one-to-one meetings to twice a month reduces the probability of an employee leaving within a year by fifteen percent. Here there is a specific action, X, and a specific result, Y. We can measure it and say: yes, it worked, or no, we were wrong.
+
+Use a simple formula:
+
+If we do X, then Y will happen, because of the logic of theory Z.
+
+Why is the "because" so important? So that you do not fall into the trap of random coincidences. If people in the office eat more apples and sales grow, it does not mean apples affect deals. Logic protects you from mistakes.
+
+And one more rule: a hypothesis must be falsifiable. If your statement cannot be refuted, for example, "Deep down our customers love our brand, even if they do not buy", that is not business. That is mythology. In research we always leave room for the data to tell us: your idea does not work. A refuted hypothesis is money saved for the company. It is better to find a mistake on paper than after the factory has been launched.
+
+Linking hypotheses to research design.
+
+The research instrument is chosen last. Managers often say: "Let's run a survey!" I ask: "Why?" "To find something out." That is a road to nowhere.
+
+Your hypotheses dictate the method.
+
+If your hypothesis is about deep motives and fears, for example, "Employees are afraid of AI because they fear being dismissed", a questionnaire will not help. People will not write the truth in a survey. You need qualitative research: in-depth interviews. You need a scalpel to uncover the truth.
+
+If the hypothesis is about scalable patterns, for example, "A red button gets two percent more clicks than a green one", forget about interviews. You need statistics and a rigorous A B test. You need a microscope.
+
+Research design is a way to put your hypothesis through a crash test. First the glasses, which is theory; then the blueprint, which is the model; then the prediction, which is the hypothesis; and only at the very end, the instrument. If all you have is a hammer, everything looks like a nail. Our task is to know when to take the scalpel and when to take the microscope.
+
+Case study. The flexible schedule paradox, and the finale.
+
+Let us consolidate everything with a real case. A large IT company introduced a flexible schedule. The director's hypothesis: if we give people freedom, they will become happier and work more productively.
+
+The model looked like this: a flexible schedule leads to satisfaction, and satisfaction leads to productivity.
+
+The pilot showed that satisfaction soared; people were happy. But team productivity fell by twelve percent. Deadlines were missed. The director was furious: "Everyone back to the office!"
+
+But as researchers, we look for the broken link. We added a moderator to the model: coordination costs.
+
+It turned out that when Peter works in the morning and Basil works in the afternoon, their shared working time shrinks to one hour. The time spent waiting for an answer grew from minutes to hours. Processes got stuck in a traffic jam.
+
+The conclusion: without a model, you would simply have demotivated the office by going back to the old ways. With a model, you reach a precise conclusion: the flexible schedule is great, but we need core hours, from two to four in the afternoon everyone is online, to remove the bottlenecks in communication. The model saved the innovation.
+
+Let us sum up.
+
+Today we learned to build the intellectual framework of your business.
+
+Theory is your glasses.
+
+The model is your blueprint.
+
+The hypothesis is your prediction.
+
+This turns chaos into a professional instrument of command over data.
+
+Your homework: choose one problem at work that worries you.
+
+Draw a model: two influencing factors and one result.
+
+Formulate a hypothesis using the formula: if, then, because.
+
+This will be your first real step towards scientific management.
+
+In the next lecture we will move on to fieldwork and learn how to conduct interviews. We will find out how to turn your hypotheses into questions that people cannot answer with platitudes.
+
+Thank you for your attention! Build bold models, and never take data on faith without a good theory behind you. See you next time!

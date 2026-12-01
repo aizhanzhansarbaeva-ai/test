@@ -1,0 +1,87 @@
+Lecture 2. Designing Business Research: from idea to blueprint.
+
+Hello, colleagues! My name is Saule Kupeshova. I hold a PhD in Economics and I am an Associate Professor. In our first session we agreed that qualitative research is the MRI of your company. We talked about why it is critical to understand the human factor. Today we move from concept to blueprint. The topic of today's session is designing business research.
+
+I want you to imagine that you are building a skyscraper. You would not just pour concrete and hope that everything turns out well, would you? You need a structural plan. In research, pouring concrete without a prior design is the shortest path to a wasted budget and lost credibility. Today we will learn to create a research design that is robust enough to satisfy the board of directors and precise enough to deliver real answers. We are moving from the phase of "I think" to the phase of "I have a plan".
+
+Part one. The philosophy of the method: the problem is your North Star.
+
+Every design begins with framing the problem. In business we often confuse symptoms with real problems.
+
+A symptom: falling sales in Europe, the Middle East and Africa.
+
+A problem: our value proposition no longer fits the changing regulatory norms in Europe.
+
+If you design research to fix the symptom, you are simply rearranging the deck chairs on the Titanic. As a leader, your first design task is to interrogate the problem. We use the "five whys" technique or a problem tree to get to the root.
+
+Once the problem is clear, we turn it into a research question. A good question is like a laser: it is focused. Instead of asking "How can we get better?", we ask: "Which specific cultural barriers stop our middle managers from adopting Agile methods?" Do you feel the difference? The first is a cloud. The second is a target.
+
+Part two. Choosing a strategy: exploratory, descriptive or causal?
+
+A key part of your design is deciding which lens you point at the problem. There are three main strategies, and choosing the wrong one is like showing up to a forest fire with a scalpel.
+
+Exploratory research is needed when the problem is fuzzy. You don't know what you don't know. Here we use small samples, in-depth interviews and open questions. Your goal is discovery.
+
+Descriptive research is for when you understand the essence of the problem and want to measure its scale. "What percentage of our customers prefer X over Y?" This creates an accurate portrait of current reality.
+
+Causal research is the Holy Grail. Does A cause B? If we raise the bonus by ten percent, will productivity rise by five percent? This requires experiments or sophisticated correlation analysis.
+
+For most of you in the EMBA programme, the path will be this: start with exploratory research to find the root cause, then move to descriptive research to prove its significance. This mixed method is the gold standard of modern management.
+
+Part three. Sampling strategy: who holds the truth?
+
+You cannot talk to everyone. So who should you talk to? This is the question of sampling.
+
+In business research we often fall into the trap of convenience sampling: we ask whoever is at hand or easiest to reach. This is dangerous. If you interview only the "happy" employees at head office, your data will be biased.
+
+We look for representativeness. In qualitative research we use purposive sampling. We do not need a random crowd; we need the right people. We need extreme cases: the most successful salesperson and the one who has just resigned. We need early adopters and conservatives. Your design must clearly state who holds the information you need and why their opinion matters.
+
+Part four. Validity and reliability: the trust factors.
+
+When you present your findings to the CEO, the first question will be: "Can I trust this?" In research we call this validity and reliability.
+
+Validity is about accuracy. Are you really measuring what you think you are measuring? If you measure loyalty by the number of social media followers, that is low validity. Followers are not always customers.
+
+Reliability is about consistency. If another researcher conducts the same study next month, will they get the same result?
+
+Build triangulation into your design: the use of several sources of data. If interviews point to a problem, internal documents should confirm it and your observations should record it. When three different lines of evidence point to the same conclusion, your design becomes bulletproof.
+
+Part five. An extended case: a failed product launch.
+
+Let us examine a real design failure. A consumer goods company wanted to launch a premium organic laundry detergent. Their research question was: "Do people want to buy organic products?" They ran a mass survey, a descriptive study. Eighty-five percent of respondents answered: "Yes, we love organic!"
+
+The company spent ten million dollars on the launch. The product failed miserably. Why? Because their research design was flawed. They asked about values when they should have studied behaviour.
+
+A better design would have looked like this. Phase one, qualitative: ethnographic observation of shoppers. We discover that people talk about organic products, but when they are in a hurry they grab whatever is cheaper. Phase two, causal: a small pilot in three stores with different price points.
+
+By designing the study as a path from words to actions, they would have saved ten million dollars. Good design is, in essence, an insurance policy for your strategic decisions.
+
+Part six. Managing constraints: time, money and ethics.
+
+A study that costs a million dollars and lasts two years is useless if the decision must be made next month. Every research design is a balance between scientific rigour and resource constraints.
+
+As EMBA students, you must also design with ethics in mind. In business this means data confidentiality, anonymity and informed consent. If your design involves monitoring corporate email without employees' knowledge, you are not only acting unethically, you are exposing the company to huge legal risks. Your design must protect the company as much as it informs it.
+
+Part seven. A mini case for you: the remote-work dilemma.
+
+Imagine that the board wants to know whether to require everyone to return to the office full-time. You have been asked to design this study.
+
+Approach A: a quick online yes or no survey. High speed, zero depth, high bias.
+
+Approach B: an action research design, where one department stays remote, one moves to hybrid and one returns to the office for three months, while performance is measured. High depth, high cost, maximum clarity.
+
+Approach C: focus groups with department heads to learn what they think. Medium depth, but it misses the reality of the front line.
+
+As a strategic leader, you will most likely propose a hybrid design: start with anonymous interviews to surface employees' fears, then run a pilot study to measure real productivity. This turns a political debate into a data-driven strategy.
+
+Conclusion.
+
+Research design is about mindfulness. It means deciding today what evidence you will need tomorrow to convince the sceptics.
+
+We have discussed finding the root of the problem, not just the symptom; choosing between exploratory, descriptive and causal strategies; the importance of purposive sampling and triangulation; and the balance between scientific rigour and business reality.
+
+Your homework: take the problem you identified in the last session. Now write your research question. Then decide: will your study be exploratory or descriptive? What is your sample: who are the ten to fifteen people you must talk to in order to solve this problem?
+
+In the next lecture we will move from the blueprint to the tools. We will discuss how to conduct the perfect in-depth interview.
+
+Thank you for your time. Remember: a leader who can design research is a leader who can design the future. See you next time!

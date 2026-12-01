@@ -1,0 +1,141 @@
+Lecture 6. Observation and document analysis: the art of seeing the invisible.
+
+Introduction. An X-ray of the organisation.
+
+Hello, colleagues! This is Saule Kupeshova. We are continuing our deep dive into the tools of business research. Today we move on to methods that I call the X-ray of the organisation. We are going to talk about observation and document analysis.
+
+Let's be honest: at the E M B A level we understand that business is a big stage. The interviews we talked about earlier are what the actors, your employees and managers, tell us in the dressing room, when they have taken off their masks or, on the contrary, put on their most formal ones. But observation is a chance to see the play itself, live, without prompters or filters.
+
+Why is this critical? Because people, even the most sincere, tend to idealise their work. There is a psychological phenomenon: we describe our actions the way the instructions say we should perform them, not the way we actually do. A huge gap appears between what is written in the strategy, what managers declare in interviews, and what really happens once the office door is closed. Today we will learn to close that gap. We will look for the truth where people are not used to looking for it: in automatic, routine actions, and in dry, seemingly boring reports.
+
+The philosophy of the method. Why does a manager need to look closely?
+
+By the end of this lecture you will master three key competencies of a practising researcher.
+
+First: the skill of the detached gaze. You will learn to record bare facts of behaviour, carefully separating them from your personal judgements and interpretations. This is harder than it seems.
+
+Second: the skill of documentary deduction. You will understand how to read between the lines of corporate procedures. Documents often say more with their silence than with their text.
+
+Third: the skill of ethical manoeuvring. You will learn how to carry out field research without turning into Big Brother, and while keeping the trust of your team.
+
+We are expanding your arsenal. If interviews help us understand meanings and motivation, observation and document analysis record physical reality. This is the foundation of evidence-based management.
+
+Observation. Direct access to action.
+
+So what is observation in business? It is the systematic study of people's behaviour in their natural environment. It is our main weapon against social desirability: the respondent's wish to appear better than they are.
+
+When do we absolutely need observation?
+
+Analysing team dynamics. In a meeting, everyone may nod at the leader. But observation will show who is really driving the discussion. Who interrupts female colleagues? Who generates the ideas that others later take credit for? Shadows and micro-expressions will tell you more about the climate in the team than any H R survey.
+
+The customer journey. Never ask customers directly whether they find the sales floor or the website convenient. They don't remember the details. Just watch where they stumble, where they freeze in hesitation, which product they pick up first, and why they put it back on the shelf.
+
+Rolling out innovation. You have bought an expensive E R P system. Surveys say everything is great. But observation will show that employees use the new software only to report to you, while the real work continues in good old Excel spreadsheets, taking twice as long.
+
+An example from practice. A large logistics company introduced a video system to monitor driver fatigue. Official reports showed ninety percent satisfaction with the new safety technology. However, direct observation revealed a shocking detail: drivers were covering the sensors with sticking plaster, or hanging their caps over them. Why? Because the sensors beeped too loudly at every turn of the head; they were irritating and made it hard to concentrate on the road. The numbers in the reports lied. The researcher's eyes did not.
+
+Typology. Choosing the observer's position.
+
+How exactly can we observe? We have four main strategies, and the choice depends on your goals and level of access.
+
+Overt observation. Everyone knows you are a researcher. It is ethical and simple. But here we run into the Hawthorne effect: people start behaving in an exemplary way. They become more productive and more polite, and they sit up straighter. This behaviour for show is also informative, but it does not reflect everyday reality.
+
+Covert observation. The classic example is mystery shopping. You see the system without embellishment, as it is for an ordinary customer. This is the gold standard for retail and services. But remember ethics: such data must be anonymised. Our goal is not to punish a particular cashier, but to find a system error in training or processes.
+
+Participant observation. My favourite method. You literally become part of the process. You go into the field, to the warehouse, the checkout, the sales department, as an ordinary employee. This gives a unique, almost physical understanding of the pain points of the process. Remember the show Undercover Boss? That is an extreme form of participant observation. Only this way will you feel why warehouse staff steal, or why managers hate the new incentive system.
+
+Non-participant observation. You are a fly on the wall. You sit in the corner of the meeting room or stand by a shelf, without interfering in what is happening. You are simply a shadow recording facts. This gives maximum objectivity with minimum influence on the process.
+
+Fieldwork and recording data.
+
+Working in the field is not just contemplation. It is a strict discipline. A professional researcher always has a field diary at hand.
+
+I recommend the double-entry method. Divide the page of your notebook into two columns.
+
+The left column is facts. Only what the camera or the eye recorded. No adjectives. For example: "Manager A looked at his watch four times in ten minutes of conversation with a customer. At the end of the conversation he did not smile and did not offer a related product."
+
+The right column is reflection and interpretation. Here go your guesses. For example: "Perhaps the manager is limited by strict timing, or is stressed because of the queue. I need to check his K P I for service time."
+
+Never mix these columns! Your task is to collect an evidence base that cannot be challenged by a subjective "it seems to me they were lazy". When you come to the board of directors with the figure "eighty percent of employees spend forty minutes every morning waiting for their computers to load", that will be an argument nobody can dispute.
+
+Document analysis. An archaeology of meaning.
+
+Documents are the materialised will of the organisation. They are not only boring instructions, but also reports, chat messages, marketing plans, meeting minutes, and even posts on corporate social networks.
+
+Why analyse them if we have already seen everything with our own eyes? To find institutional gaps. These are situations where words and deeds diverge at the level of the system.
+
+For example:
+
+Your company's code of corporate ethics says, in large letters: "We value work-life balance."
+
+But when you analyse the metadata of corporate email, you see that seventy percent of emails from top management are sent after nine in the evening and are marked "Urgent!".
+
+This is your key insight! The problem of burnout and toxicity in the company lies not in bad people, but in the contradiction between the official document and the real culture of communication.
+
+How do you analyse documents professionally? We use content analysis. This is not just reading; it is counting. We count how often certain concepts are mentioned. If the word "innovation" appears a hundred and fifty times in the annual report, and the word "customer" only three times, we understand management's real priorities, whatever they declare at conferences. Documents never lie about priorities, if you know how to look at them.
+
+Advantages and barriers. Weighing the odds.
+
+Let's be objective and weigh up all the pros and cons of these methods.
+
+Advantages:
+
+Objectivity. You record actions that happen regardless of what the person thinks of themselves. Action is the final point of any process.
+
+Context. You see not only what happened, but in what surroundings. Maybe the employee is rude to customers because there is a drill running right next to their ear? A survey will not show that, but observation will show it instantly.
+
+Discovering tacit knowledge. People often do brilliant things on autopilot. An experienced machinist or surgeon cannot always explain how they do it. Observation lets you capture that technique and turn it into a standard for others.
+
+Limitations, and how to deal with them:
+
+Observer subjectivity. We all tend to see what we want to see. If we are looking for laziness, we will find it. The solution: triangulation. Use two observers, or supplement your notes with video recording.
+
+Ethical risks. Total surveillance can destroy whatever trust is left in a team. The solution: complete transparency. Explain to the team: "We are studying not your work, but the efficiency of our processes, to make them simpler for you." Study the system, not individuals.
+
+Labour intensity. Observation is expensive. One hour of a live process requires three hours of subsequent analysis. So use this method selectively, for the most critical nodes of your business.
+
+Case study. Why does customer centricity kill service?
+
+Imagine the situation: a large bank introduces a new strategy, "Absolute customer centricity".
+
+Documents: the new procedure says the manager must smile, address the customer by name, and offer tea or coffee.
+
+Interviews: in focus groups, managers beat their chests: "We love our customers, we offer tea to absolutely everyone."
+
+Observation: a researcher spends three days in a branch, simply sitting on the visitors' sofa. What do they see? The managers are frazzled, their faces are tense, and there is no tea anywhere.
+
+What is the reason? Laziness? Sabotage? Observation gives the answer: the managers do not offer tea not because they are unkind. It is because their K P I, set out in another document, requires that handling time does not exceed three minutes. Offering tea and making small talk adds at least two to three minutes to the conversation. The manager is caught in a death loop: either they follow the service procedure and lose their speed bonus, or they work fast but break the standards of courtesy.
+
+Without observation you would never have found this contradiction. You would keep training employees to smile, without understanding that the problem lies in incompatible numbers in their contracts.
+
+A mini case for self-check.
+
+Let's test your research instinct. The situation: you notice that creativity in the marketing department has dropped sharply. Team meetings have become dull, and the ideas grey.
+
+Option A: send everyone an anonymous questionnaire: "How creative do you feel, on a scale from one to ten?"
+
+Option B: analyse the minutes of the last five brainstorming sessions, and personally attend a couple of meetings as a silent observer.
+
+Of course, option B. Why? Because in a questionnaire people will write: "Mercury is in retrograde." But by observing, you may see that the head of the department, without realising it, criticises any unconventional idea within the first five seconds of it being voiced. That is a creativity killer that no test will reveal.
+
+Conclusion and homework.
+
+So, today we learned to be corporate detectives. We understood three important things:
+
+Observation reveals real behaviour that people often hide behind words.
+
+Documents are traces of the real priorities of power, not just paper.
+
+Only a combination of these methods gives a rounded and, most importantly, honest picture of your business.
+
+Your homework. Tomorrow at work, set aside just fifteen minutes. Simply sit in the cafeteria, in a corner of the office, or in the customer area. Observe any familiar process: how people make coffee, how they get into the lift, or how they start a meeting.
+
+Write down five bare facts, what you saw, and five of your interpretations, what you thought about it.
+
+Then find one document, an instruction or a procedure, that regulates this process.
+
+Compare them. You will be amazed at how different reality is from paper.
+
+In the next lecture we will move on to a critically important stage: sampling. We will learn how to choose, out of a thousand employees, exactly the twenty people who will give you answers to all your questions, without distorting the results.
+
+Thank you for your attention! Look carefully, record precisely, and remember: in business, never trust words until you have seen the actions with your own eyes. See you next time!
